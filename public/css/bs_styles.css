@@ -95,3 +95,8 @@
 .contact-address-centering{
 	margin-top: 130px;
 }
+
+#number_up a{
+	color: inherit;
+}
+
