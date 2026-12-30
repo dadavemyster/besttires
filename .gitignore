@@ -1,0 +1,6 @@
+private-notes/
+Thumbs.db
+desktop.ini
+.DS_Store
+_notes/
+.env*
